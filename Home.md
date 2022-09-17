@@ -24,6 +24,8 @@ API Reference: https://openapi.pandadoc.com/#/
 
 This Github repository contains the base Library code and some test console applications to demonstrate various API calls.
 
+The library package only contains a partial subset of the available PandaDoc APIs.  More will be added over time, as new use cases dictate.
+
 The library package is also available through **Nuget:** https://www.nuget.org/packages/PandaDocDotNetCoreSDK/
 
 ***
