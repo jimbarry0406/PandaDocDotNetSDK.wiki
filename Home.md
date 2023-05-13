@@ -1,4 +1,7 @@
 # PandaDocDotNetCoreSDK
+
+.NET PandaDoc Library
+
 **Private** Library --- not affiliated with PandaDoc in any way
 
 **Website:** https://github.com/jimbarry0406/PandaDocDotNetSDK/wiki
